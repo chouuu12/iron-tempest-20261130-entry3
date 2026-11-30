@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRON TEMPEST — a storm-lit foundry fighter</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a0b06'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23ffd23e'%3ET%3C/text%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #07070d; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #0a0a14; cursor: pointer; }
+  #hint { color: #8a93b8; font: 13px Arial, sans-serif; text-align: center; padding: 8px 12px 0; }
+  #hint b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"><b>IRON TEMPEST</b> — P1: A/D move, W jump, S block, F jab, G heavy, H special, T super &nbsp;·&nbsp; P2: Arrows, Numpad 1/2/3, 0 super &nbsp;·&nbsp; Tap block just before a hit to parry. Best of 3, 60s rounds.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
